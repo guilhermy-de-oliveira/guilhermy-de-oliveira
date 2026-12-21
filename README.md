@@ -68,6 +68,6 @@ The project was designed as a modular foundation for developers interested in bu
 
 ## About Me
 
-- High school student planning to pursue a degree in Software Engineering or a related field.
+- Technical High School graduate in Building Construction transitioning into Software Development / Systems Analysis and Development (ADS).
 - Developing my programming skills through hands-on projects.
 - Interested in game development and creating an original RPG in the future.
