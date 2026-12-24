@@ -1,10 +1,10 @@
 import './App.css'
-import AboutMe from './components/AboutMe'
+import Profile from './components/Profile.jsx'
 
 function App() {
   return (
     <>
-    <AboutMe/>
+      <Profile />
     </>
   )
 }
