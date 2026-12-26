@@ -1,40 +1,42 @@
-/* Mapeamento das áreas do Grid */
 .profile-icon {
     grid-area: icon;
+    width: 100%;
+    min-width: 0;
 }
 
 .profile-text {
     grid-area: text;
+    min-width: 0;
+}
+
+.profile-icon img {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    display: block;
+    border-radius: 25%;
 }
 
 /* Desktop */
 @media (min-width: 1024px) {
     .profile {
-        font-size: 12px;
-
         display: grid;
-        grid-template-columns: 18em 1fr;
-        grid-template-rows: 2em;
-        grid-template-areas:
-            "icon text";
-        align-items: center;
+        grid-template-columns: 14em 1fr;
+        grid-template-areas: "icon text";
         gap: 0em 1.5em;
-        width: fit-content;
         margin: 0 auto;
+        align-items: center;
+        
+        font-size: 8px;
     }
 
     .profile-icon img {
         width: 100%;
-        height: auto;
-        object-fit: cover;
-        display: block;
-        border-radius: 25%;
     }
 
     .profile-name {
         text-align: left;
         font-family: var(--font-title);
-        font-size: 5em;
+        font-size: 3.5em;
         font-weight: bold;
         margin: 0;
     }
@@ -42,15 +44,58 @@
     .profile-alias {
         text-align: left;
         font-family: var(--font-text);
-        font-size: 2em;
+        font-size: 1.5em;
         opacity: 0.7;
-        margin: 0;
+        margin: 0 0 0.15em 0;
     }
 
     .profile-cargo {
         text-align: left;
         font-family: var(--font-text);
-        font-size: 3em;
-        margin: 0.5em 0 0 0;
+        font-size: 2em;
+        margin: 0;
+    }
+}
+
+/* Celular e Telas Menores */
+@media (max-width: 1023px) {
+    .profile {
+        display: grid;
+        grid-template-rows: 40em 1fr;
+        grid-template-areas: "icon" "text";
+        gap: auto 0em;
+        margin: 0 0;
+        align-items: center;
+
+        font-size: 9px;
+    }
+
+    .profile-icon img {
+        height: 100%;
+        margin: 0 auto;
+    }
+
+    .profile-name {
+        text-align: center;
+        font-family: var(--font-title);
+        font-size: 3.5em;
+        font-weight: bold;
+        margin: 0 0 0.25em 0;
+        line-height: 1em;
+    }
+
+    .profile-alias {
+        text-align: center;
+        font-family: var(--font-text);
+        font-size: 1.5em;
+        opacity: 0.7;
+        margin: 0 0 1.5em 0;
+    }
+
+    .profile-cargo {
+        text-align: center;
+        font-family: var(--font-text);
+        font-size: 2em;
+        margin: 0 0 0;
     }
 }
