@@ -1,7 +1,5 @@
 # Hi there! 👋
 
-Also known online as **Invalid Block**.
-
 I'm an aspiring **Software Engineer** interested in software development, systems architecture, programming fundamentals, and problem-solving.
 
 ## Tech Stack
